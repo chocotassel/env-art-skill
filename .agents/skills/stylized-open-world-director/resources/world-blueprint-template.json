@@ -1,0 +1,126 @@
+{
+  "project_name": "my-stylized-fantasy-world",
+  "art_direction": "stylized_fantasy",
+  "target_engine": "UE5.8",
+  "map_size_km": [2.0, 2.0],
+  "player_metrics": {
+    "eye_height_m": 1.7,
+    "run_speed_mps": 6.0,
+    "sprint_speed_mps": 8.5,
+    "measured_jump_reach_m": 4.2,
+    "measured_jump_apex_m": 1.6
+  },
+  "primal_cause": {
+    "name": "World Tree of Aether",
+    "geological_effect": "Massive roots uplift concentric mountain rings and carve radial river valleys from central sanctuary springs.",
+    "supernatural_anomalies": [
+      "Floating citadel shards held aloft by upward aether currents directly above a sunken crater lake"
+    ]
+  },
+  "pacing_targets": {
+    "micro_poi_interval_sec": 35,
+    "medium_hub_interval_min": 4.0
+  },
+  "macro_weenie": {
+    "id": "LND_MACRO_01",
+    "name": "World Tree Canopy & Floating Sanctum",
+    "height_m": 850,
+    "visible_from_biomes": ["emerald_windmill_plains", "corrupted_root_forest", "titan_wall_steppe", "sky_shard_highlands"],
+    "hybrid_construction": "Vista Mesh trunk/canopy + traversable Landscape root terraces"
+  },
+  "biomes": [
+    {
+      "id": "emerald_windmill_plains",
+      "name": "Emerald Windmill Plains",
+      "emotion": "warm_hopeful",
+      "color_palette": {
+        "dominant": ["lush_emerald_green", "warm_sunlit_gold"],
+        "secondary": ["limestone_cream"],
+        "accent": ["azure_windmill_cloth"],
+        "avoid": ["muddy_brown", "pure_black_shadows"]
+      },
+      "physical_boundaries": ["east_grand_river_gorge", "north_titan_wall"],
+      "regional_hub": {
+        "id": "LND_REG_01",
+        "name": "Sunspire Citadel",
+        "visible_distance_m": 900
+      },
+      "historical_layers": [
+        "Ancient obsidian root-shrine pylons",
+        "Old Kingdom arched aqueducts",
+        "Current timber windmills and roadside campfires"
+      ],
+      "vantage_point": {
+        "name": "Dawn Arch Overlook",
+        "compression_entry": "Narrow mossy stone tunnel emerging onto cliff ledge",
+        "foreground_frame": "Wind-bent pine and stone arch",
+        "scale_references": ["circling_white_birds", "village_tiled_roofs", "tall_cloth_banners"]
+      }
+    },
+    {
+      "id": "corrupted_root_forest",
+      "name": "Duskveil Root Forest",
+      "emotion": "mysterious_tense",
+      "color_palette": {
+        "dominant": ["deep_indigo_bark", "violet_mist"],
+        "secondary": ["muted_teal_moss"],
+        "accent": ["bioluminescent_amber_spores"],
+        "avoid": ["bright_daylight_grass"]
+      },
+      "physical_boundaries": ["west_deep_canyon_chasm", "south_ancient_retaining_wall"],
+      "regional_hub": {
+        "id": "LND_REG_02",
+        "name": "Hollow Bough Abbey",
+        "visible_distance_m": 750
+      },
+      "historical_layers": [
+        "Petrified primordial mega-roots",
+        "Collapsed gothic root-abbey buttresses",
+        "Explorer rope bridges and lantern camps"
+      ],
+      "vantage_point": {
+        "name": "Root-Bridge Threshold",
+        "compression_entry": "Dense twilight canopy footpath descending between twin root walls",
+        "foreground_frame": "Hanging lanterns over ravine mist",
+        "scale_references": ["human_statue_monoliths", "rope_bridge_planks"]
+      }
+    },
+    {
+      "id": "titan_wall_steppe",
+      "name": "Ashen Bastion Steppe",
+      "emotion": "epic_melancholic",
+      "color_palette": {
+        "dominant": ["ochre_grass", "weathered_slate_stone"],
+        "secondary": ["amber_dusk_fog"],
+        "accent": ["crimson_war_banners"],
+        "avoid": ["neon_cyan"]
+      },
+      "physical_boundaries": ["south_titan_wall", "north_glacial_ridge"],
+      "regional_hub": {
+        "id": "LND_REG_03",
+        "name": "Shattered Gate Fortress",
+        "visible_distance_m": 1200
+      },
+      "historical_layers": [
+        "Fallen Titan rib-arches buried in steppe",
+        "Imperial multi-kilometer defense wall",
+        "Siege ruins and nomad watchtowers"
+      ],
+      "vantage_point": {
+        "name": "Breached Causeway",
+        "compression_entry": "Sunken siege trench climbing up to broken gatehouse",
+        "foreground_frame": "Broken giant sword and tattered war banners",
+        "scale_references": ["war_banners", "collapsed_siege_towers", "flocks_of_crows"]
+      }
+    }
+  ],
+  "main_route_beats": [
+    { "id": "B01", "name": "Sanctuary Cave Exit", "type": "teach", "intensity": 0.15 },
+    { "id": "B02", "name": "Dawn Arch Vista", "type": "rest", "intensity": 0.2 },
+    { "id": "B03", "name": "Mill Road Skirmish", "type": "combat", "intensity": 0.55 },
+    { "id": "B04", "name": "River Bridge Crossing", "type": "explore", "intensity": 0.4 },
+    { "id": "B05", "name": "Root Forest Ambush", "type": "combat", "intensity": 0.75 },
+    { "id": "B06", "name": "Abbey Campfire Overlook", "type": "rest", "intensity": 0.15 },
+    { "id": "B07", "name": "Shattered Gate Boss Arena", "type": "climax", "intensity": 0.95 }
+  ]
+}
